@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Homebridge UI Layout Editor</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>Homebridge UI Layout Editor</h1>
+        <p id="summary">Loading...</p>
+      </div>
+      <div class="toolbar">
+        <label class="search">
+          <span>Search</span>
+          <input id="searchInput" type="search" autocomplete="off">
+        </label>
+        <label class="toggle">
+          <input id="hiddenToggle" type="checkbox" checked>
+          <span>Hidden</span>
+        </label>
+        <button id="reloadButton" type="button" class="icon-button" title="Reload" aria-label="Reload">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.7 6.3A8 8 0 1 0 20 12h-2a6 6 0 1 1-1.8-4.3L13 11h8V3z"/>
+          </svg>
+        </button>
+        <button id="saveButton" type="button" class="primary">Save</button>
+      </div>
+    </header>
+
+    <main id="rooms" class="rooms" aria-live="polite"></main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
